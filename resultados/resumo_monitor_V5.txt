@@ -1,0 +1,2 @@
+amostras=101  uso medio=78.9%  potencia media=23.6 W  clock maximo=1206 MHz  temp maxima=81 C
+com GPU ocupada (>0%): amostras=87  uso medio=91.6%  potencia media=26.4 W
